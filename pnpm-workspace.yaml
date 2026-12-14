@@ -1,6 +1,6 @@
 allowBuilds:
   "@percy/core": true
-  "@percy/ember@https://codeload.github.com/ijlee2/percy-ember/tar.gz/5d7df0e2cd5230cc1ee0ee0ccc8ff9ea3edf1613": true
+  "@percy/ember@https://codeload.github.com/ijlee2/percy-ember/tar.gz/503755ced9b416ed4db95760ec0c34ac1d344ae0": true
   core-js: false
   protobufjs: false
   unrs-resolver: false
