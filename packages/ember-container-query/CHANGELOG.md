@@ -1,5 +1,11 @@
 # ember-container-query
 
+## 7.2.0
+
+### Minor Changes
+
+- [#330](https://github.com/ijlee2/ember-container-query/pull/330) Updated dependencies (ember-element-helper to v1) ([@ijlee2](https://github.com/ijlee2))
+
 ## 7.1.8
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # test-app
 
+## 3.4.3
+
+### Patch Changes
+
+- [#330](https://github.com/ijlee2/ember-container-query/pull/330) Updated dependencies (ember-element-helper to v1) ([@ijlee2](https://github.com/ijlee2))
+
 ## 3.4.2
 
 ### Patch Changes
