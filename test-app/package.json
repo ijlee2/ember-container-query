@@ -55,7 +55,7 @@
     "@glint/template": "^1.11.2",
     "@glint/tsserver-plugin": "^2.7.19",
     "@rollup/plugin-babel": "^7.2.1",
-    "@shared-configs/eslint-config-ember": "workspace:*",
+    "@shared-configs/eslint-ember": "workspace:*",
     "@shared-configs/prettier": "workspace:*",
     "@shared-configs/typescript": "workspace:*",
     "@types/qunit": "^2.19.14",
